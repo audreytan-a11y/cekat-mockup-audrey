@@ -266,3 +266,13 @@ html,body{overflow-x:clip}
 .r2i .cu-big{font-size:72px;font-weight:800;letter-spacing:-.04em;line-height:1;vertical-align:-.12em;margin:0 4px;font-variant-numeric:tabular-nums;display:inline-block;min-width:3.6ch;text-align:right}
 .r2i .cuh .cu__n{font-variant-numeric:tabular-nums}
 @media(max-width:900px){.r2i .trust__h.cuh{font-size:21px}.r2i .cu-big{font-size:52px}}
+/* r2i pink pill with logos */
+.r2i .tag--pink{display:inline-flex;align-items:center}
+.tag__sep{display:inline-block;width:1px;height:13px;background:rgba(255,255,255,.55);margin:0 10px}
+.tag__lk{display:inline-flex;align-items:center;gap:6px}
+.tag__lk img{height:13px;width:auto;filter:brightness(0) invert(1);display:block}
+.tag__lk em{font-style:normal;font-size:10px;font-weight:600;opacity:.85;letter-spacing:0}
+@media(max-width:900px){.tag__sep{margin:0 7px;height:11px}.tag__lk{gap:4px}.tag__lk img{height:11px}}
+/* speaker frame: headroom + soft bottom fade */
+.spk__ph img{width:auto!important;height:88%!important;max-width:96%;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%)}
+.spk__grid>*{min-width:0}
