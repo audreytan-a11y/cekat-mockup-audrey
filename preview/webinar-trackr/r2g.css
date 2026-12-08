@@ -295,3 +295,44 @@ html,body{overflow-x:clip}
 .tag__lk .bdiv{height:11px;margin:0 3px}
 @media(max-width:480px){.r2i .nav .brand{gap:7px}.r2i .nav .bdiv{height:13px;margin:0 2px}.r2i .nav.nav--s{padding:8px 0!important}}
 .tix__row{flex-direction:column-reverse;align-items:flex-start;gap:10px}.tix__k{white-space:nowrap}
+.tix__l{margin-bottom:0}
+/* ===== r2i mobile audit fixes ===== */
+.r2i .hero__l .h1wrap{display:block;width:fit-content}
+.r2i .r-ctas .btn{min-height:46px;justify-content:center}
+.r2i .nav .btn--sm{min-height:44px;display:inline-flex;align-items:center}
+.r2i .nav__menu a{min-height:44px;display:inline-flex;align-items:center}
+.r2i .nav .brand,.r2i .foot .brand{min-height:44px;display:inline-flex;align-items:center}
+.r2i .faq summary{min-height:44px;align-items:center;padding-top:4px;padding-bottom:4px}
+.r2i .foot p a{display:inline-block;padding:12px 2px}
+.r2i .tix__eb{font-size:12px}
+.r2i .reg__hd em{font-size:12px!important}
+.r2i .reg label{font-size:12px!important}
+.r2i .count span{font-size:12px!important}
+.r2i .hero .gps .gp b{font-size:13px}.r2i .hero .gps .gp em{font-size:12px}
+@media(max-width:900px){
+ .r2i .tag--pink{font-size:11.5px!important;letter-spacing:.12em}
+ .r2i .hero .gps .gp b{font-size:12.5px}.r2i .hero .gps .gp em{font-size:12px}
+ .r2i .regsec__row .tix,.r2i .regsec .reg{max-width:520px}
+ .r2i .spk__ph{max-width:440px}
+ .r2i .foot__in{flex-direction:column;gap:6px;text-align:center}
+ .r2i .final h2{font-size:40px;text-wrap:balance}
+}
+@media(max-width:400px){
+ .r2i .hero h1{font-size:34px}
+ .r2i .r-ctas{gap:8px}
+ .r2i .r-ctas .btn{flex:1 1 0;padding:14px 10px;font-size:14.5px;white-space:nowrap}
+ .r2i .nav .brand img{height:14px!important}
+ .r2i .nav .btn--sm{padding:8px 12px!important;font-size:12.5px!important}
+ .r2i .nav .brand{gap:6px}
+ .r2i .reg__hd b{font-size:18px;white-space:nowrap}
+ .r2i .final h2{font-size:34px}
+ .r2i .spk__st b{font-size:24px}
+}
+@media(max-width:380px){.r2i .hero .gps .gp.p2{display:none!important}}
+.r2i .foot i.fd{font-style:normal}
+@media(max-width:600px){.r2i .foot i.fd{display:none}.r2i .foot .fl{display:block;white-space:nowrap}.r2i .foot p{line-height:1.3}}
+@media(min-width:901px) and (max-width:1180px){
+ .r2i .hero .gps .gp.p1{top:12%;right:2%}
+ .r2i .hero .gps .gp.p2{top:21%;right:-2%}
+ .r2i .hero .gps .gp.p3{top:30%;right:-1%}
+}
