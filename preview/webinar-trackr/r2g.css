@@ -336,3 +336,4 @@ html,body{overflow-x:clip}
  .r2i .hero .gps .gp.p2{top:21%;right:-2%}
  .r2i .hero .gps .gp.p3{top:30%;right:-1%}
 }
+@media(max-width:600px){.r2i .foot p a{padding:14px 2px}}
