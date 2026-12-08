@@ -276,3 +276,22 @@ html,body{overflow-x:clip}
 /* speaker frame: headroom + soft bottom fade */
 .spk__ph img{width:auto!important;height:88%!important;max-width:96%;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%)}
 .spk__grid>*{min-width:0}
+/* r2i ticket: discount */
+.tix__row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.tix__row .tix__k{margin:0}
+.tix__eb{background:#FF00B8;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:8px;white-space:nowrap;box-shadow:0 8px 18px -8px rgba(255,0,184,.7)}
+.tix__was{margin:0;font-size:16px;color:#94a3b8;font-weight:600}
+.tix__was s{text-decoration-thickness:2px;text-decoration-color:#FF00B8}
+.tix__slot{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-size:13.5px;font-weight:600;color:#be0088}
+.tix__slot i{width:8px;height:8px;border-radius:50%;background:#FF00B8;box-shadow:0 0 0 0 rgba(255,0,184,.6);animation:slotp 1.6s ease-out infinite}
+@keyframes slotp{0%{box-shadow:0 0 0 0 rgba(255,0,184,.55)}100%{box-shadow:0 0 0 9px rgba(255,0,184,0)}}
+@media(prefers-reduced-motion:reduce){.tix__slot i{animation:none}}
+/* r2i sticky nav: deep navy glass once scrolled */
+.r2i .nav{position:fixed!important;top:0;left:0;right:0;z-index:60;transition:background .25s ease,padding .25s ease,box-shadow .25s ease;border-bottom:1px solid transparent!important}
+.r2i .nav.nav--s{padding:10px 0!important;background:linear-gradient(90deg,rgba(11,63,149,.9),rgba(8,26,72,.92))!important;backdrop-filter:blur(14px) saturate(140%)!important;-webkit-backdrop-filter:blur(14px) saturate(140%)!important;border-bottom:1px solid rgba(255,255,255,.1)!important;box-shadow:0 1px 0 rgba(255,0,184,.45),0 12px 30px -14px rgba(3,10,35,.6)!important}
+.r2i .nav.nav--s .nav__menu{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.14)!important}
+.bdiv{display:inline-block;width:1px;height:16px;background:rgba(255,255,255,.55);margin:0 4px;vertical-align:middle}
+.r2i .nav .brand{display:inline-flex;align-items:center;gap:10px}
+.tag__lk .bdiv{height:11px;margin:0 3px}
+@media(max-width:480px){.r2i .nav .brand{gap:7px}.r2i .nav .bdiv{height:13px;margin:0 2px}.r2i .nav.nav--s{padding:8px 0!important}}
+.tix__row{flex-direction:column-reverse;align-items:flex-start;gap:10px}.tix__k{white-space:nowrap}
