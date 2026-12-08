@@ -254,3 +254,10 @@ html,body{overflow-x:clip}
  .r2i .hero .gps .gp.p2{top:25%;right:-15%;left:auto}
  .r2i .hero .gps .gp.p3{top:36%;right:-10%;left:auto}
 }
+/* r2i nameplate */
+.np{position:absolute;z-index:4;display:flex;flex-direction:column;gap:2px;padding:12px 18px 12px 16px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.38);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 40px -20px rgba(8,30,90,.6);white-space:nowrap;border-left:3px solid #FF00B8}
+.np b{font-size:17px;font-weight:700;color:#fff;letter-spacing:-.01em;line-height:1.2}
+.np span{font-size:13px;font-weight:500;color:#d9e9ff}
+.r2i .hero:not(.jh) .np{left:2%;bottom:15%}
+@media(max-width:900px){.r2i .hero:not(.jh) .np{left:0;bottom:12%;padding:9px 14px 9px 12px}.np b{font-size:15px}.np span{font-size:12px}}
+.r2i .hero:not(.jh) .np{bottom:20%}@media(max-width:900px){.r2i .hero:not(.jh) .np{bottom:14%}}
