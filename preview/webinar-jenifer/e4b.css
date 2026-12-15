@@ -1,0 +1,26 @@
+/* ===== E3: exact Cekat x Trackr colours (Trackr LP r2c.css --P / --K) ===== */
+.e4b{--cb:#1352BF;--cp:#FF00B8;--a1:#1352BF;--a1l:#FF00B8;--a2:#FF00B8}
+.e4b .hl{background:linear-gradient(90deg,var(--cb) 0%,var(--cp) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(19,82,191,.55)) drop-shadow(0 0 2px rgba(255,255,255,.18))}
+.e4b .vbtn{background:linear-gradient(120deg,var(--cb) 0%,var(--cp) 100%)!important;box-shadow:0 14px 34px -12px rgba(255,0,184,.55),0 10px 30px -14px rgba(19,82,191,.8),inset 0 0 0 1px rgba(255,255,255,.18)!important}
+.e4b .nav .btn--sm{border-color:var(--cp)!important}
+.e4b .vaud{border-color:rgba(19,82,191,.6)}
+.e4b .vaud i{background:linear-gradient(135deg,var(--cb),var(--cp));box-shadow:0 0 10px rgba(255,0,184,.8)}
+.e4b .vcd{background:linear-gradient(rgba(10,10,16,.92),rgba(10,10,16,.92)) padding-box,linear-gradient(120deg,var(--cb),var(--cp)) border-box}
+.e4b .vcd__d{background:linear-gradient(120deg,rgba(19,82,191,.55),rgba(255,0,184,.35));border-color:rgba(255,255,255,.18)}
+.e4b .vcd__n div:first-child{border-color:var(--cb);background:rgba(19,82,191,.22)}
+.e4b .vcd__n div:last-child{border-color:var(--cp);background:rgba(255,0,184,.16)}
+.e4b .vbar::before{background:linear-gradient(90deg,transparent,var(--cb) 30%,var(--cp) 70%,transparent)}
+.e4b .ve .vh__bg{background:radial-gradient(46% 70% at 76% 46%,rgba(19,82,191,.30),transparent 70%),radial-gradient(30% 45% at 94% 86%,rgba(255,0,184,.16),transparent 70%),radial-gradient(40% 50% at 6% 100%,rgba(255,0,184,.07),transparent 70%),#050507}
+
+.e4b .vtag small{color:#FF00B8}
+.e4b .vtag::before{background:linear-gradient(180deg,#1352BF,#FF00B8)}
+.e4b .vepic .glow{background:radial-gradient(closest-side,rgba(19,82,191,.62),rgba(255,0,184,.18) 56%,transparent 77%)}
+@media(min-width:1001px){
+ .e4b .vepic .glow{background:radial-gradient(closest-side,rgba(19,82,191,.75),rgba(255,0,184,.22) 56%,transparent 77%);opacity:.95}
+ .e4b .vepic img{filter:drop-shadow(-8px -6px 30px rgba(19,82,191,.55)) drop-shadow(8px -6px 30px rgba(255,0,184,.28))}
+ .e4b .ve .vh__bg{background:radial-gradient(48% 70% at 74% 52%,rgba(19,82,191,.38),transparent 70%),radial-gradient(34% 50% at 92% 82%,rgba(255,0,184,.18),transparent 70%),radial-gradient(40% 50% at 15% 100%,rgba(255,0,184,.08),transparent 70%),#050507}
+}
+/* softer, lighter tints of #1352BF / #FF00B8 for the highlight (comfortable on black) */
+.e4b .hl{background:linear-gradient(90deg,#6E9BFF 0%,#B98AF0 50%,#FF7AD9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:none;text-shadow:none}
+.e4b .vtag{background:linear-gradient(135deg,rgba(14,14,24,.72),rgba(14,14,24,.55))}
+.e4b .vtag small{color:#FF7AD9}
