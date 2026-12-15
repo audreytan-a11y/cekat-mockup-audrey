@@ -586,3 +586,6 @@ body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{flex:1 1 0;min-width:0;width
 @media(max-width:379px){body.e4b .vcta{flex-direction:column;gap:10px}
 body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{flex:none;width:100%}}
 @media(min-width:380px) and (max-width:599px){body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{flex:0 0 calc(50% - 6px);width:calc(50% - 6px);max-width:calc(50% - 6px)}}
+/* r21: WA FAB always visible from page load (no scroll-to-show); slide-in is decorative only */
+body.e4b .wafab,body.e4b .wafab.is-on{opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:box-shadow .2s ease;animation:wafabIn .35s ease-out .15s backwards}
+@media(prefers-reduced-motion:reduce){body.e4b .wafab,body.e4b .wafab.is-on{animation:none}}
