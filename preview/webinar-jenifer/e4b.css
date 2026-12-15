@@ -350,3 +350,10 @@ body.e4b .nav .nav__r a.btn.btn--sm:hover,body.e4b .nav .nav__r a.btn.btn--sm:fo
 .e4b .vintro{background:radial-gradient(60% 50% at 85% 20%,rgba(255,0,184,.10),transparent 70%),radial-gradient(55% 45% at 10% 70%,rgba(19,82,191,.22),transparent 70%),linear-gradient(180deg,#19123D 0%,#1A1442 55%,#1A1440 100%)}
 .e4b .vintro::before{background:linear-gradient(180deg,rgba(25,18,61,0) 0%,rgba(25,18,61,.65) 60%,#19123D 100%)}
 .e4b .wx.wy{background:radial-gradient(45% 35% at 94% 38%,rgba(255,0,184,.09),transparent 70%),radial-gradient(45% 40% at 6% 62%,rgba(19,82,191,.16),transparent 70%),linear-gradient(180deg,#1A1440 0%,#16133A 45%,#100E28 100%)}
+/* r10: softer outline numbers + reference-style square grid */
+.e4b .wyc__n{opacity:1;font-size:78px;top:10px;right:16px;-webkit-text-stroke:1.5px rgba(255,122,217,.48)}
+.e4b .wyc:nth-child(2) .wyc__n{-webkit-text-stroke:1.5px rgba(143,176,255,.5)}
+.e4b .wyc::before{background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:88px 88px;background-position:-1px -1px;-webkit-mask-image:linear-gradient(225deg,#000 25%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(225deg,#000 25%,rgba(0,0,0,.35) 100%)}
+.e4b .wyc{padding-top:84px}
+@media(min-width:700px){.e4b .wyc{padding-top:30px}.e4b .wyc__n{font-size:120px;top:-4px;right:22px}}
+@media(min-width:1000px){.e4b .wyc__n{font-size:160px;top:-6px;right:26px}}
