@@ -484,3 +484,45 @@ body.e4b .nav .nav__r a.btn.btn--sm:hover,body.e4b .nav .nav__r a.btn.btn--sm:fo
 .e4b .wpr__h{max-width:none;font-size:clamp(32px,9.4vw,58px)}
 .e4b .wpr__h .gt{white-space:nowrap}
 .e4b .wreg__note .ph{margin-top:6px}
+/* r13: 3 price cards */
+.e4b .wpcs{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;max-width:520px;margin:48px auto 0;text-align:left}
+.e4b .wpcs .wpc{margin:0;max-width:none;display:flex;flex-direction:column}
+.e4b .wpc--n{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.035);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.e4b .wpc--n .wpc__l{color:rgba(255,255,255,.6)}
+.e4b .wpc--w2 .wpc__l{color:#FF7AD9}
+.e4b .wpc--w2 .wpc__bd{background:#1A1440;color:#FF9BE0;border:1px solid rgba(255,122,217,.7);box-shadow:none}
+.e4b .wpc__t{margin:8px 0 0;font-size:20px;font-weight:800;line-height:1.3;color:#fff}
+.e4b .wpc__d{margin:4px 0 0;font-size:14px;line-height:1.45;color:rgba(255,255,255,.62)}
+.e4b .wpc__s{margin:18px 0 0;font-size:15px;line-height:1.3}
+.e4b .wpc__s s{text-decoration:line-through;opacity:.85}
+.e4b .wpc__s:empty{display:none}
+.e4b .wpc__pr{margin:6px 0 0;display:block}
+.e4b .wpc__s:empty + .wpc__pr{margin-top:18px}
+.e4b .wpc__pr b{font-size:clamp(40px,12vw,52px);font-weight:900;line-height:1.05;color:#fff;white-space:nowrap}
+.e4b .wpc__pr b.wpc__phb{color:#FF9BE0;font-size:clamp(34px,10vw,44px);text-decoration:underline dashed rgba(255,122,217,.6) 2px;text-underline-offset:8px}
+.e4b .wpc__ls li{align-self:start}
+.e4b .wpc__btn--o{display:flex;align-items:center;justify-content:center;margin-top:26px;min-height:54px;border-radius:999px;font-size:17px;font-weight:800;color:#FF7AD9;text-decoration:none;border:1.5px solid #FF00B8;background:rgba(255,0,184,.06);transition:background .2s,box-shadow .2s,color .2s}
+.e4b .wpc__btn--o:hover{background:rgba(255,0,184,.16);color:#fff;box-shadow:0 0 0 4px rgba(255,0,184,.14),0 0 26px -4px rgba(255,0,184,.6)}
+.e4b .wpc .wpc__btn{margin-top:auto}
+.e4b .wpc .wpc__ls{margin-bottom:26px}
+@media(min-width:1024px){
+ .e4b .wpr__in{max-width:1180px}
+ .e4b .wpcs{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(14,auto);column-gap:22px;row-gap:0;align-items:stretch}
+ .e4b .wpcs .wpc{display:grid;grid-row:span 14;grid-template-rows:subgrid;padding:34px 26px 26px}
+ .e4b .wpcs .wpc__ls{display:contents}
+ .e4b .wpcs .wpc__ls li{margin-top:16px}
+ .e4b .wpcs .wpc__ls li:first-child{margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+ .e4b .wpcs .wpc__s:empty{display:block}
+ .e4b .wpcs .wpc__s:empty + .wpc__pr{margin-top:6px}
+ .e4b .wpcs .wpc__pr{align-self:end}
+ .e4b .wpcs .wpc__pr b{font-size:clamp(36px,3.3vw,50px)}
+ .e4b .wpcs .wpc__pr b.wpc__phb{font-size:clamp(30px,2.8vw,42px)}
+ .e4b .wpcs .wpc__btn,.e4b .wpcs .wpc__btn--o{margin-top:28px;align-self:end}
+ .e4b .wpcs .wpc--hi{transform:translateY(-8px)}
+}
+/* form: 2 products */
+.e4b .wpos{display:grid;gap:10px}
+.e4b .wpo .ph,.e4b .wpo__b .ph{font-size:.9em}
+.e4b .wpc .wpc__btn.wpc__btn--o{background:rgba(255,0,184,.06)!important;color:#FF7AD9!important;box-shadow:none!important;border:1.5px solid #FF00B8}
+.e4b .wpc .wpc__btn.wpc__btn--o:hover{background:rgba(255,0,184,.16)!important;color:#fff!important;box-shadow:0 0 0 4px rgba(255,0,184,.14),0 0 26px -4px rgba(255,0,184,.6)!important}
+.e4b .nw{white-space:nowrap}
