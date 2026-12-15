@@ -1,5 +1,5 @@
 (function(){
-  var T=new Date("2027-01-16T00:00:00+07:00").getTime();
+  var T=new Date(document.body.getAttribute("data-cd")||"2027-01-16T00:00:00+07:00").getTime();
   function p(n){return n<10?"0"+n:""+n}
   function set(c,v){document.querySelectorAll("."+c).forEach(function(e){e.textContent=v})}
   function tick(){var s=Math.max(0,Math.floor((T-Date.now())/1000));
