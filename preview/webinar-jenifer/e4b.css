@@ -575,3 +575,14 @@ body.e4b .nav .nav__ghost:hover,body.e4b .nav .nav__ghost:focus-visible{backgrou
 }
 /* r19: smooth hero→speaker seam (fade speaker glows in from the top) */
 .e4b .vintro{background:linear-gradient(180deg,#19123D 0,rgba(25,18,61,0) 160px),radial-gradient(60% 50% at 85% 20%,rgba(255,0,184,.10),transparent 70%),radial-gradient(55% 45% at 10% 70%,rgba(19,82,191,.22),transparent 70%),linear-gradient(180deg,#19123D 0%,#1A1442 55%,#1A1440 100%)}
+/* r20: hero pair [Lihat Topik ghost] [Daftar Sekarang] */
+body.e4b .vcta{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;gap:12px}
+body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:56px;margin:0;padding:0 30px;border-radius:999px;font-size:17px;font-weight:800;line-height:1.1;white-space:nowrap;text-align:center;flex:0 0 auto;min-width:210px;width:auto}
+body.e4b .vcta .vhghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);text-decoration:none;transition:background .2s,border-color .2s}
+body.e4b .vcta .vhghost:hover,body.e4b .vcta .vhghost:focus-visible{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.55);color:#fff}
+@media(min-width:600px) and (max-width:1000px){body.e4b .vcta{justify-content:center;width:100%;max-width:none}}
+@media(max-width:599px){body.e4b .vcta{width:100%;max-width:none;align-self:stretch}
+body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{flex:1 1 0;min-width:0;width:auto;padding:0 12px;font-size:16px}}
+@media(max-width:379px){body.e4b .vcta{flex-direction:column;gap:10px}
+body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{flex:none;width:100%}}
+@media(min-width:380px) and (max-width:599px){body.e4b .vcta .vhghost,body.e4b .vcta a.vbtn.vhcta{flex:0 0 calc(50% - 6px);width:calc(50% - 6px);max-width:calc(50% - 6px)}}
