@@ -9,7 +9,6 @@ body.e4b .nav .nav__r a.btn.btn--sm{border-color:var(--cp)!important}
 .e4b .vcd__d{background:linear-gradient(120deg,rgba(19,82,191,.55),rgba(255,0,184,.35));border-color:rgba(255,255,255,.18)}
 .e4b .vcd__n div:first-child{border-color:var(--cb);background:rgba(19,82,191,.22)}
 .e4b .vcd__n div:last-child{border-color:var(--cp);background:rgba(255,0,184,.16)}
-.e4b .vbar::before{background:linear-gradient(90deg,transparent,var(--cb) 30%,var(--cp) 70%,transparent)}
 .e4b .ve .vh__bg{background:radial-gradient(46% 70% at 76% 46%,rgba(19,82,191,.30),transparent 70%),radial-gradient(30% 45% at 94% 86%,rgba(255,0,184,.16),transparent 70%),radial-gradient(40% 50% at 6% 100%,rgba(255,0,184,.07),transparent 70%),#050507}
 
 .e4b .vtag small{color:#FF00B8}
@@ -165,10 +164,6 @@ body.e4b .nav .nav__r a.btn.btn--sm{border-color:var(--cp)!important}
 .e4b .vaud--live i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#FF00B8;animation:e4bpulse 2s ease-out infinite}
 @keyframes e4bpulse{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(2.6);opacity:0}}
 @media(prefers-reduced-motion:reduce){.e4b .vaud--live i::after{animation:none;display:none}}
-@media(max-width:380px){.e4b .vbar__in{gap:10px;padding:10px 14px}.e4b .vbar .vbtn{padding:0 16px;font-size:14px}.e4b .vbar__t b{font-size:13.5px}.e4b .vbar__t span{font-size:12.5px}}
-@media(max-width:350px){.e4b .vbar .vbtn{padding:0 12px;font-size:13.5px}.e4b .vbar__t span,.e4b .vbar__t b{white-space:nowrap}.e4b .vbar__t b{font-size:13px}}
-.e4b .vbar__t .yr{font-style:normal}@media(max-width:350px){.e4b .vbar__t .yr{display:none}}
-.e4b .vbar__t .sep{font-style:normal}@media(max-width:350px){.e4b .vbar__t span{white-space:normal;line-height:1.3}.e4b .vbar__t .sep{display:none}.e4b .vbar__t span b{display:block}}
 .e4b .vsub{text-wrap:balance}.e4b .vsub .nw{white-space:nowrap}
 @media(max-width:380px){.e4b .nav .pt em{display:none}body.e4b .nav .nav__r a.btn.btn--sm{padding:0 12px!important;letter-spacing:.04em!important}}
 @media(max-width:340px){body.e4b .nav .nav__r a.btn.btn--sm{padding:0 10px!important;font-size:11.5px!important;letter-spacing:.02em!important}}
@@ -297,11 +292,11 @@ body.e4b .nav .nav__r a.btn.btn--sm:hover,body.e4b .nav .nav__r a.btn.btn--sm:fo
 .e4b .wy__arc{border-color:rgba(80,120,245,.55)}
 @media(min-width:700px){.e4b .wyc__t{min-height:2.6em}}
 /* floating WhatsApp button */
-.e4b .wafab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(var(--barh,76px) + 14px + env(safe-area-inset-bottom));z-index:60;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#25D366;box-shadow:0 8px 24px rgba(0,0,0,.35),0 2px 6px rgba(37,211,102,.35);opacity:0;visibility:hidden;transform:translateY(16px) scale(.9);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s,box-shadow .2s ease}
+.e4b .wafab{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:60;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#25D366;box-shadow:0 8px 24px rgba(0,0,0,.35),0 2px 6px rgba(37,211,102,.35);opacity:0;visibility:hidden;transform:translateY(16px) scale(.9);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s,box-shadow .2s ease}
 .e4b .wafab.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .3s ease,transform .3s ease,visibility 0s,box-shadow .2s ease}
 .e4b .wafab:hover,.e4b .wafab:focus-visible{box-shadow:0 10px 28px rgba(0,0,0,.4),0 0 0 4px rgba(37,211,102,.25)}
 .e4b .wafab svg{width:30px;height:30px}
-@media(min-width:1001px){.e4b .wafab{width:56px;height:56px;right:28px;bottom:calc(var(--barh,76px) + 20px)}.e4b .wafab svg{width:32px;height:32px}}
+@media(min-width:1001px){.e4b .wafab{width:56px;height:56px;right:max(24px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom))}.e4b .wafab svg{width:32px;height:32px}}
 @media(prefers-reduced-motion:reduce){.e4b .wafab,.e4b .wafab.is-on{transition:none;transform:none}}
 
 /* speaker option C (picked by Audrey) */
@@ -526,3 +521,21 @@ body.e4b .nav .nav__r a.btn.btn--sm:hover,body.e4b .nav .nav__r a.btn.btn--sm:fo
 .e4b .wpc .wpc__btn.wpc__btn--o{background:rgba(255,0,184,.06)!important;color:#FF7AD9!important;box-shadow:none!important;border:1.5px solid #FF00B8}
 .e4b .wpc .wpc__btn.wpc__btn--o:hover{background:rgba(255,0,184,.16)!important;color:#fff!important;box-shadow:0 0 0 4px rgba(255,0,184,.14),0 0 26px -4px rgba(255,0,184,.6)!important}
 .e4b .nw{white-space:nowrap}
+
+/* r14: no sticky bar, no hero countdown; pills row + hero CTA */
+body.te.e4b{padding-bottom:0}
+.e4b .vewrap{padding-bottom:110px}
+.e4b .vpills{display:flex;flex-wrap:wrap;align-items:center;gap:8px;height:auto;min-height:0;margin:0 0 20px;order:1;align-self:flex-start}
+.e4b .vpills .vaud{margin:0;order:0;align-self:auto}
+.e4b .vdate{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;box-sizing:border-box;border:1px solid rgba(255,122,217,.45);background:rgba(255,0,184,.08);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.e4b .vdate svg{width:15px;height:15px;color:#FF7AD9;flex:none}
+.e4b .vcta{order:4;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px}
+.e4b .vhcta{min-height:56px;padding:0 30px;font-size:17px;font-weight:800;background:#FF00B8!important;box-shadow:0 16px 36px -14px rgba(255,0,184,.85)!important}
+.e4b .vhcta:hover{background:#FF33C6!important;box-shadow:0 0 0 5px rgba(255,0,184,.18),0 18px 40px -12px rgba(255,0,184,.9)!important}
+.e4b .vmeta{margin:0;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.66);text-wrap:balance}
+.e4b .vmeta b{color:#fff}
+@media(max-width:1000px){.e4b .vepic{order:5}.e4b .vcta{flex-direction:column;align-items:stretch;text-align:center;gap:10px;margin-top:24px}.e4b .vhcta{width:100%}}
+@media(min-width:600px) and (max-width:1000px){.e4b .vpills{align-self:center;justify-content:center}.e4b .vcta{align-self:center;width:100%;max-width:420px}}
+@media(max-width:359px){.e4b .vdate,.e4b .vpills .vaud{font-size:11.5px;letter-spacing:.08em;padding:0 12px}}
+@media(min-width:1001px){.e4b .vpills{margin-bottom:24px}.e4b .vcta{margin-top:34px}}
+@media(max-width:599px){.e4b .vcta{align-self:stretch;width:100%}}
