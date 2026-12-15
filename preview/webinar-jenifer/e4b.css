@@ -296,3 +296,10 @@ body.e4b .nav .nav__r a.btn.btn--sm:hover,body.e4b .nav .nav__r a.btn.btn--sm:fo
 .e4b .wy__bg::after{background:linear-gradient(180deg,#050507 0,rgba(5,5,7,0) 80px,rgba(5,5,7,0) calc(100% - 80px),#050507 100%)}
 .e4b .wy__arc{border-color:rgba(80,120,245,.55)}
 @media(min-width:700px){.e4b .wyc__t{min-height:2.6em}}
+/* floating WhatsApp button */
+.e4b .wafab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(var(--barh,76px) + 14px + env(safe-area-inset-bottom));z-index:60;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#25D366;box-shadow:0 8px 24px rgba(0,0,0,.35),0 2px 6px rgba(37,211,102,.35);opacity:0;visibility:hidden;transform:translateY(16px) scale(.9);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s,box-shadow .2s ease}
+.e4b .wafab.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .3s ease,transform .3s ease,visibility 0s,box-shadow .2s ease}
+.e4b .wafab:hover,.e4b .wafab:focus-visible{box-shadow:0 10px 28px rgba(0,0,0,.4),0 0 0 4px rgba(37,211,102,.25)}
+.e4b .wafab svg{width:30px;height:30px}
+@media(min-width:1001px){.e4b .wafab{width:56px;height:56px;right:28px;bottom:calc(var(--barh,76px) + 20px)}.e4b .wafab svg{width:32px;height:32px}}
+@media(prefers-reduced-motion:reduce){.e4b .wafab,.e4b .wafab.is-on{transition:none;transform:none}}
