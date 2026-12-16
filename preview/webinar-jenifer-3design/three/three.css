@@ -146,12 +146,6 @@ html[data-design=light] .wyi,html[data-design=v2] body.e4b.nx .wyi{background:li
 html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.55)!important}
 html[data-design=v2d] body.e4b.nx article.wyc{background:#0F1D3A!important;border:1px solid rgba(47,107,224,.24)!important}
 html[data-design=v2d] body.e4b.nx .wyi{background:#13264A!important}
-/* v2 heroes: no card. Full-bleed hero on the page background; content aligned with the nav container (max 1320 + --px) */
-body.e4b.nx header.nxh{max-width:none!important;width:100%;padding:0!important;margin:0!important;background:var(--bg);overflow:hidden}
-body.e4b.nx header.nxh .nxh__card{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;box-sizing:border-box;width:100%;max-width:1320px;margin:0 auto;padding:0 var(--px);overflow:visible}
-body.e4b.nx header.nxh .nxh__tx{padding-left:0!important;padding-right:0!important}
-body.e4b.nx header.nxh .nxh__ph{margin-left:calc(var(--px)*-1);margin-right:calc(var(--px)*-1)}
-@media(min-width:900px){body.e4b.nx header.nxh .nxh__ph{margin-left:0;margin-right:0}body.e4b.nx header.nxh .nxh__tx{padding-right:24px!important}}
 body.e4b.nx .nxsq .q--nsw{display:none}
 
 /* speaker heading in blue */
@@ -170,3 +164,38 @@ html[data-design=v2] body.e4b.nx .wyc .wyc__n,html[data-design=v2d] body.e4b.nx 
 html[data-design=light] .wyc .wyc__n{color:transparent!important;-webkit-text-fill-color:transparent!important;-webkit-text-stroke-color:rgba(255,255,255,.38)!important}
 html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.8)!important}
 html[data-design=light] .wyc .wyi__leg span,html[data-design=v2] body.e4b.nx .wyc .wyi__leg span{color:rgba(255,255,255,.9)!important;-webkit-text-fill-color:rgba(255,255,255,.9)!important}
+
+/* r: more organic squares by the form + FAQ (desktop dk set / phone mb set) */
+body.e4b.nx .nxa--m9{right:14px;top:22px;--u:8px}
+body.e4b.nx .nxa--m10{left:12px;bottom:26px;--u:8px}
+body.e4b.nx .nxa--m11{left:14px;top:24px;--u:8px}
+body.e4b.nx .nxa--m12{right:16px;bottom:40px;--u:9px}
+@media(min-width:768px){body.e4b.nx .nxa--m9{right:44px;top:40px;--u:11px}body.e4b.nx .nxa--m10{left:40px;bottom:50px;--u:11px}body.e4b.nx .nxa--m11{left:44px;top:44px;--u:11px}body.e4b.nx .nxa--m12{right:60px;bottom:60px;--u:11px}}
+@media(min-width:1200px){
+ body.e4b.nx .nxa--fm2{--u:26px;left:max(24px,calc(50% - 590px));top:50%}
+ body.e4b.nx .nxa--fm3{--u:14px;left:calc(50% - 400px);bottom:70px}
+ body.e4b.nx .nxa--fm4{--u:20px;left:calc(50% + 340px);top:250px}
+ body.e4b.nx .nxa--fm5{--u:12px;left:calc(50% + 470px);top:56%}
+ body.e4b.nx .nxa--fm6{--u:16px;left:calc(50% + 360px);bottom:70px}
+ body.e4b.nx .nxa--fq1{--u:24px;left:max(24px,calc(50% - 600px));top:90px}
+ body.e4b.nx .nxa--fq2{--u:12px;left:calc(50% - 470px);top:46%}
+ body.e4b.nx .nxa--fq3{--u:20px;left:calc(50% + 400px);top:160px}
+ body.e4b.nx .nxa--fq4{--u:14px;left:calc(50% + 480px);top:60%}
+ body.e4b.nx .nxa--fq5{--u:10px;left:calc(50% - 390px);bottom:90px}
+}
+/* pills: all like "Live webinar" -- pale blue fill, blue text, dot, fully rounded, no border */
+body.e4b.nx :is(.nxp,.wreg__pill,.wpr__st){display:inline-flex!important;align-items:center;gap:7px;height:26px;padding:0 11px!important;border-radius:999px!important;background:#E6EEFD!important;border:0!important;box-shadow:none!important;color:#1352BF!important;-webkit-text-fill-color:#1352BF!important;font:500 13px/1 var(--sans)!important;letter-spacing:0!important;text-transform:none!important;white-space:nowrap}
+body.e4b.nx .wreg__pill::before{content:"";width:6px;height:6px;border-radius:50%;background:#1352BF;flex:none}
+body.e4b.nx .wpr__st i{width:6px!important;height:6px!important;border-radius:50%!important;background:#1352BF!important;box-shadow:none!important;animation:none}
+body.e4b.nx .nxp i{background:#1352BF}
+html[data-design=v2d] body.e4b.nx :is(.nxp,.wreg__pill,.wpr__st){background:#15284F!important;color:#9DBDF7!important;-webkit-text-fill-color:#9DBDF7!important;border:0!important}
+html[data-design=v2d] body.e4b.nx :is(.nxp i,.wpr__st i),html[data-design=v2d] body.e4b.nx .wreg__pill::before{background:#9DBDF7!important}
+/* hero "Hosted by" card: left of Nic at shoulder/collar height (~45% down), just below the left checker+dots cluster */
+body.e4b.nx .nxh__tag{top:var(--tgt,45%)!important;bottom:auto!important;left:var(--tgl,12px)!important}
+@media(min-width:900px){body.e4b.nx .nxh__tag{--tgt:57%}}
+html[data-design=v2d] body.e4b.nx .nxh__card{background:#0D1424!important;border-color:rgba(255,255,255,.1)!important}
+@media(min-width:768px) and (max-width:1199px){body.e4b.nx .nxa--m12{right:22px;bottom:22px}}
+@media(min-width:1200px){
+ body.e4b.nx .nxa--fm2{--u:40px}body.e4b.nx .nxa--fm3{--u:18px}body.e4b.nx .nxa--fm4{--u:30px}body.e4b.nx .nxa--fm5{--u:20px}body.e4b.nx .nxa--fm6{--u:24px}
+ body.e4b.nx .nxa--fq1{--u:34px}body.e4b.nx .nxa--fq2{--u:20px}body.e4b.nx .nxa--fq3{--u:30px}body.e4b.nx .nxa--fq4{--u:22px}body.e4b.nx .nxa--fq5{--u:14px}
+}
