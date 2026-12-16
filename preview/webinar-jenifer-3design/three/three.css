@@ -85,8 +85,6 @@ body.e4b.nx .vintro__tx::after{right:0;top:0;background:var(--b0,var(--b))}
  body.e4b.nx .vintro__tx::before,body.e4b.nx .vintro__tx::after{width:32px;height:32px}
  body.e4b.nx .vintro__tx::before{left:32px;right:auto;top:0;background-size:8px 8px}
  body.e4b.nx .vintro__tx::after{left:0;right:auto;top:0}}
-/* pain-point illustration panels: soft Cekat-blue instead of grey */
-body.e4b.nx .wyi{background:linear-gradient(180deg,#EAF1FD 0%,#DCE7FB 100%)!important;border:1px solid rgba(19,82,191,.18)!important}
 
 /* =====================================================================
    DARK v2: same Next.js layout, deep navy. No glows / gradients / pink / purple.
@@ -120,7 +118,7 @@ html[data-design=v2d] body.e4b.nx .wfq .wfaq summary::after,html[data-design=v2d
 html[data-design=v2d] body.e4b.nx .wfq .wfaq details[open] summary::after{background:linear-gradient(#fff,#fff) center/10px 1.5px no-repeat,#0D1424!important}
 html[data-design=v2d] body.e4b.nx a.wafab{box-shadow:none!important}
 /* pain-point panels: dark blue tint, calm hairline */
-html[data-design=v2d] body.e4b.nx .wyi{background:#12234A!important;border:1px solid rgba(47,107,224,.32)!important}
+html[data-design=v2d] body.e4b.nx .wyi{background:#0D1424!important;border:1px solid rgba(255,255,255,.08)!important}
 html[data-design=v2d] body.e4b.nx main{background:#0A0F1C!important}
 html[data-design=v2d] body.e4b.nx :is(section.wx,.vintro,.wx__in){background-color:transparent!important}
 
@@ -140,12 +138,6 @@ html[data-design=v2d] body.e4b.nx .wya--off .wya__tag{color:#C3CEE3!important;-w
 html[data-design=v2d] body.e4b.nx .wyi__leg span{color:#C3CEE3!important;-webkit-text-fill-color:#C3CEE3!important}
 html[data-design=v2d] body.e4b.nx .wpc:not(.wpc--n) .wpc__l,html[data-design=v2d] body.e4b.nx .wpc .wpc__l{color:#A9B6CF}
 html[data-design=v2d] body.e4b.nx .wpc:not(.wpc--n) .wpc__l{color:#7FA8F5!important;-webkit-text-fill-color:#7FA8F5!important}
-/* pain-point cards: soft blue card + deeper blue illustration panel (Light + Light v2); dark-blue tint in Dark v2. Dark design unchanged. */
-html[data-design=light] .wyc,html[data-design=v2] body.e4b.nx .wyc{background:#EEF4FF!important;border:1px solid #C9DAF8!important}
-html[data-design=light] .wyi,html[data-design=v2] body.e4b.nx .wyi{background:linear-gradient(180deg,#DCE7FB 0%,#E6EEFD 100%)!important;border:1px solid rgba(19,82,191,.2)!important}
-html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.55)!important}
-html[data-design=v2d] body.e4b.nx article.wyc{background:#0F1D3A!important;border:1px solid rgba(47,107,224,.24)!important}
-html[data-design=v2d] body.e4b.nx .wyi{background:#13264A!important}
 body.e4b.nx .nxsq .q--nsw{display:none}
 
 /* speaker heading in blue */
@@ -153,17 +145,8 @@ body.e4b.nx h2.vintro__h{color:#1352BF!important;-webkit-text-fill-color:#1352BF
 html[data-design=v2d] body.e4b.nx h2.vintro__h{color:#2F6BE0!important;-webkit-text-fill-color:#2F6BE0!important}
 
 /* speaker heading: casual marker script (Caveat 600, closest match to Audrey's reference), slight extra slant */
-body.e4b.nx h2.vintro__h{font-family:"Caveat",var(--sans)!important;font-weight:600!important;font-size:clamp(46px,12.5vw,64px)!important;line-height:1!important;letter-spacing:0!important;transform:rotate(-2deg);transform-origin:left center;margin:4px 0 18px!important;text-wrap:balance}
+body.e4b.nx h2.vintro__h{font-family:"Caveat Brush",var(--sans)!important;font-weight:400!important;font-size:clamp(46px,12.5vw,64px)!important;line-height:1!important;letter-spacing:0!important;transform:rotate(-2deg);transform-origin:left center;margin:4px 0 18px!important;text-wrap:balance}
 @media(min-width:900px){body.e4b.nx h2.vintro__h{font-size:clamp(60px,5.4vw,78px)!important}}
-/* pain cards: deep Cekat blue with white text (Light + Light v2); Dark v2 keeps dark-blue cards with white text */
-html[data-design=light] .wyc,html[data-design=v2] body.e4b.nx .wyc{background:#1A56C4!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:none!important}
-html[data-design=light] .wyi,html[data-design=v2] body.e4b.nx .wyi{background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.24)!important;box-shadow:none!important}
-html[data-design=light] .wyc .wyc__t,html[data-design=v2] body.e4b.nx .wyc .wyc__t,html[data-design=v2d] body.e4b.nx .wyc .wyc__t{color:#fff!important;-webkit-text-fill-color:#fff!important}
-html[data-design=light] .wyc .wyc__p,html[data-design=v2] body.e4b.nx .wyc .wyc__p,html[data-design=v2d] body.e4b.nx .wyc .wyc__p{color:rgba(255,255,255,.85)!important;-webkit-text-fill-color:rgba(255,255,255,.85)!important}
-html[data-design=v2] body.e4b.nx .wyc .wyc__n,html[data-design=v2d] body.e4b.nx .wyc .wyc__n{color:rgba(255,255,255,.75)!important;-webkit-text-fill-color:rgba(255,255,255,.75)!important}
-html[data-design=light] .wyc .wyc__n{color:transparent!important;-webkit-text-fill-color:transparent!important;-webkit-text-stroke-color:rgba(255,255,255,.38)!important}
-html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.8)!important}
-html[data-design=light] .wyc .wyi__leg span,html[data-design=v2] body.e4b.nx .wyc .wyi__leg span{color:rgba(255,255,255,.9)!important;-webkit-text-fill-color:rgba(255,255,255,.9)!important}
 
 /* r: more organic squares by the form + FAQ (desktop dk set / phone mb set) */
 body.e4b.nx .nxa--m9{right:14px;top:22px;--u:8px}
@@ -199,3 +182,16 @@ html[data-design=v2d] body.e4b.nx .nxh__card{background:#0D1424!important;border
  body.e4b.nx .nxa--fm2{--u:40px}body.e4b.nx .nxa--fm3{--u:18px}body.e4b.nx .nxa--fm4{--u:30px}body.e4b.nx .nxa--fm5{--u:20px}body.e4b.nx .nxa--fm6{--u:24px}
  body.e4b.nx .nxa--fq1{--u:34px}body.e4b.nx .nxa--fq2{--u:20px}body.e4b.nx .nxa--fq3{--u:30px}body.e4b.nx .nxa--fq4{--u:22px}body.e4b.nx .nxa--fq5{--u:14px}
 }
+/* pain cards: original white cards + light grey panels (Light / Light v2); Dark v2 = default #111A2E, neutral panel */
+html[data-design=v2d] body.e4b.nx article.wyc{background:#111A2E!important;border:1px solid rgba(255,255,255,.09)!important}
+html[data-design=v2d] body.e4b.nx .wyc :is(.wyc__t){color:#fff!important;-webkit-text-fill-color:#fff!important}
+/* a few more loose squares elsewhere (desktop only) */
+@media(min-width:1200px){
+ body.e4b.nx .nxa--sp3{--u:20px;right:-56px;top:46px}
+ body.e4b.nx .nxa--sp4{--u:12px;right:-30px;bottom:18%}
+ body.e4b.nx .nxa--ut2{--u:18px;left:calc(50% + 450px);top:42px}
+ body.e4b.nx .nxa--ft2{--u:14px;left:calc(50% + 120px);top:calc(var(--u)*-1)}
+}
+@media(min-width:768px) and (max-width:1199px){body.e4b.nx .nxa--m5{top:6px;left:24px;--u:10px}}
+body.e4b.nx h2.vintro__h{transform:skewX(-8deg)!important;transform-origin:left bottom}
+@media(min-width:900px){body.e4b.nx h2.vintro__h{font-size:clamp(50px,4.3vw,62px)!important;white-space:nowrap}}
