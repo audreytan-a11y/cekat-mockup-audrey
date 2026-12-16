@@ -283,3 +283,9 @@ html.fv-lock,html.fv-lock body{overflow:hidden}
  .fv__p::after{animation:fv-ring 2.4s cubic-bezier(.2,.6,.3,1) 1.2s infinite}
 }
 @media (prefers-reduced-motion:reduce){body.e4b.nx .fvm,body.e4b.nx .fvm.is-open,.fvm__d,.fv__p,.fvm__x{transition:none!important}.fvm__d{transform:none}}
+
+/* ===== rev H: hero "AI." square breathes like an AI thinking cursor (v2 / v2d); frozen visible for reduced motion ===== */
+@media (prefers-reduced-motion:no-preference){
+ @keyframes nx-cur{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.1;transform:scale(.85)}}
+ body.e4b.nx .nxh h1 .hl::after{animation:nx-cur 1.6s ease-in-out infinite;transform-origin:50% 50%;will-change:opacity,transform}
+}
