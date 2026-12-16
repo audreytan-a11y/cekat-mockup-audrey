@@ -308,3 +308,11 @@ html[data-design=v2d] #form .wfi select:focus,html[data-design=dark] #form .wfi 
 html[data-design=v2] #form .wck{font-family:Geist,system-ui,sans-serif;color:#585862;opacity:1}
 html[data-design=v2d] #form .wck{font-family:Geist,system-ui,sans-serif;color:#C3CEE3;opacity:1}
 html[data-design=v2d] #form .wck input,html[data-design=dark] #form .wck input{accent-color:#2F6BE0}
+
+/* ===== rev J: pain cards tidy -- heading/body share left edge, full-width body, tablet single column, corner deco outside card ===== */
+/* cause: legacy e4b.css @media(min-width:700px) .wyc__t{align-self:end;padding-right:90px} + .wyc__p{padding-right:40px} (from old 2-col card grid) right-shifted balanced headings and narrowed body */
+body.e4b.nx .wyc .wyc__t{align-self:stretch!important;padding-right:0!important}
+body.e4b.nx .wyc .wyc__p{align-self:stretch!important;padding-right:0!important}
+@media(min-width:700px) and (max-width:1023px){body.e4b.nx .wy .wy__grid{grid-template-columns:minmax(0,1fr)!important;max-width:560px!important;margin-inline:auto!important}}
+body.e4b.nx .nxa--ut1{left:-28px;bottom:-28px}
+
