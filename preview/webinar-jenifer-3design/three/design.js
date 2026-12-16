@@ -94,3 +94,36 @@
     els.forEach(function(e){io.observe(e);});
   }
 })();
+
+/* ---- rev G: founder video pop-up. Drop a YouTube or .mp4 link into FOUNDER_VIDEO_URL later; empty = "segera hadir" placeholder ---- */
+var FOUNDER_VIDEO_URL='';
+(function(){
+  var ph=document.querySelector('figure.vintro__ph');if(!ph)return;
+  var poster=(ph.querySelector('img.ph-v2')||ph.querySelector('img')).getAttribute('src');
+  var b=document.createElement('button');b.type='button';b.className='fv';b.setAttribute('aria-haspopup','dialog');
+  b.innerHTML='<span class="fv__p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span><span class="fv__l">Tonton pesan dari&nbsp;Nic</span>';
+  ph.appendChild(b);
+  var m=document.createElement('div');m.className='fvm';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Pesan video dari Nicholas');m.setAttribute('aria-hidden','true');
+  m.innerHTML='<div class="fvm__bg" data-close></div><div class="fvm__d"><div class="fvm__f"></div><button type="button" class="fvm__x" aria-label="Tutup video" data-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>';
+  document.body.appendChild(m);
+  var f=m.querySelector('.fvm__f'),x=m.querySelector('.fvm__x'),last=null;
+  function media(u){
+    var y=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{6,})/);
+    if(y)return '<iframe src="https://www.youtube-nocookie.com/embed/'+y[1]+'?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="Pesan dari Nicholas" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    if(/\.(mp4|webm|mov)(\?|#|$)/i.test(u))return '<video src="'+u+'" poster="'+poster+'" controls autoplay playsinline></video>';
+    return '';
+  }
+  function fill(){
+    var u=(window.FOUNDER_VIDEO_URL||FOUNDER_VIDEO_URL||'').trim(),h=u?media(u):'';
+    f.innerHTML=h||'<div class="fvm__ph"><img src="'+poster+'" alt="" aria-hidden="true"><div class="fvm__dim"></div><div class="fvm__tx"><p class="fvm__t">Video segera hadir ✨</p><p class="fvm__s">Pesan dari Nic lagi disiapkan</p></div></div>';
+  }
+  function open(){last=document.activeElement;fill();m.setAttribute('aria-hidden','false');document.documentElement.classList.add('fv-lock');
+    requestAnimationFrame(function(){m.classList.add('is-open');x.focus({preventScroll:true});});}
+  function close(){if(!m.classList.contains('is-open'))return;m.classList.remove('is-open');m.setAttribute('aria-hidden','true');document.documentElement.classList.remove('fv-lock');
+    setTimeout(function(){if(!m.classList.contains('is-open'))f.innerHTML='';},400);  /* stops playback */
+    if(last&&last.focus)last.focus({preventScroll:true});}
+  b.addEventListener('click',open);
+  m.addEventListener('click',function(e){if(e.target.closest('[data-close]'))close();});
+  document.addEventListener('keydown',function(e){if(!m.classList.contains('is-open'))return;if(e.key==='Escape'){e.preventDefault();close();}else if(e.key==='Tab'){e.preventDefault();x.focus();}});
+  window.addEventListener('pageshow',close);
+})();
