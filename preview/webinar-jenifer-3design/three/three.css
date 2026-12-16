@@ -92,7 +92,7 @@ html[data-design=v2d],html[data-design=v2d] body.e4b.nx{background:#0A0F1C!impor
 html[data-design=v2d] body.e4b.nx .q--s{background:var(--b0)}
 /* surfaces */
 html[data-design=v2d] body.e4b.nx .nav,html[data-design=v2d] body.e4b.nx .nav.is-s,html[data-design=v2d] body.e4b.nx .nav.scrolled,html[data-design=v2d] body.e4b.nx .nav[data-s]{background:rgba(10,15,28,.94)!important;border-bottom-color:var(--line)!important}
-html[data-design=v2d] body.e4b.nx :is(.nxh__card,.vintro__card,.wyc,.wpc,.wreg__f,.wpr__cd>div,.nxh__tag,.vintro__ph figcaption,.foot,.vintro__tx,section#faq.wfq details){background:#111A2E!important}
+html[data-design=v2d] body.e4b.nx :is(.nxh__card,.vintro__card,.wpc,.wreg__f,.wpr__cd>div,.nxh__tag,.vintro__ph figcaption,.foot,.vintro__tx,section#faq.wfq details){background:#111A2E!important}
 html[data-design=v2d] body.e4b.nx .foot{background:#0D1424!important}
 html[data-design=v2d] body.e4b.nx .vintro__ph{background:#0D1424}
 html[data-design=v2d] body.e4b.nx :is(.wfi input,.wreg input[type=text],.wreg input[type=tel],.wreg input[type=email],.wpm__t,.wpm__r){background:#0D1424!important;color:#fff!important;-webkit-text-fill-color:#fff;border-color:rgba(255,255,255,.14)!important}
@@ -136,5 +136,5 @@ html[data-design=v2d] body.e4b.nx .wpc:not(.wpc--n) .wpc__l{color:#7FA8F5!import
 html[data-design=light] .wyc,html[data-design=v2] body.e4b.nx .wyc{background:#EEF4FF!important;border:1px solid #C9DAF8!important}
 html[data-design=light] .wyi,html[data-design=v2] body.e4b.nx .wyi{background:linear-gradient(180deg,#DCE7FB 0%,#E6EEFD 100%)!important;border:1px solid rgba(19,82,191,.2)!important}
 html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.55)!important}
-html[data-design=v2d] body.e4b.nx .wyc{background:#0F1D3A!important;border:1px solid rgba(47,107,224,.24)!important}
+html[data-design=v2d] body.e4b.nx article.wyc{background:#0F1D3A!important;border:1px solid rgba(47,107,224,.24)!important}
 html[data-design=v2d] body.e4b.nx .wyi{background:#13264A!important}
