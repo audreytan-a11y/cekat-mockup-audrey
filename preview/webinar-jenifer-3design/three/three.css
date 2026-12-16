@@ -132,3 +132,9 @@ html[data-design=v2d] body.e4b.nx .wya--off .wya__tag{color:#C3CEE3!important;-w
 html[data-design=v2d] body.e4b.nx .wyi__leg span{color:#C3CEE3!important;-webkit-text-fill-color:#C3CEE3!important}
 html[data-design=v2d] body.e4b.nx .wpc:not(.wpc--n) .wpc__l,html[data-design=v2d] body.e4b.nx .wpc .wpc__l{color:#A9B6CF}
 html[data-design=v2d] body.e4b.nx .wpc:not(.wpc--n) .wpc__l{color:#7FA8F5!important;-webkit-text-fill-color:#7FA8F5!important}
+/* pain-point cards: soft blue card + deeper blue illustration panel (Light + Light v2); dark-blue tint in Dark v2. Dark design unchanged. */
+html[data-design=light] .wyc,html[data-design=v2] body.e4b.nx .wyc{background:#EEF4FF!important;border:1px solid #C9DAF8!important}
+html[data-design=light] .wyi,html[data-design=v2] body.e4b.nx .wyi{background:linear-gradient(180deg,#DCE7FB 0%,#E6EEFD 100%)!important;border:1px solid rgba(19,82,191,.2)!important}
+html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.55)!important}
+html[data-design=v2d] body.e4b.nx .wyc{background:#0F1D3A!important;border:1px solid rgba(47,107,224,.24)!important}
+html[data-design=v2d] body.e4b.nx .wyi{background:#13264A!important}
