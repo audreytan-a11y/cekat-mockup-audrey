@@ -24,3 +24,39 @@ html[data-design=v2] .dsw button[aria-checked=true]{background:#0A0A0A}
 @media(max-height:560px){.dsw button{min-height:32px}}
 /* very narrow phones: keep both hero buttons inside the card */
 @media(max-width:350px){body.e4b.nx .nxh__cta{gap:8px}body.e4b.nx .nxh__cta .nxb{padding:0 10px!important;font-size:10.5px!important;letter-spacing:.02em!important;white-space:nowrap}}
+/* ---------- v2: pixel accents below the hero (Light/Dark: hidden) ---------- */
+.nxa{display:none}
+body.e4b.nx .nxa{display:grid;position:absolute;z-index:2;pointer-events:none;--u:9px;grid-auto-columns:var(--u);grid-auto-rows:var(--u)}
+body.e4b.nx :is(.vintro,section.wx,.foot){overflow-x:clip}
+body.e4b.nx :is(#pembicara>.ct,#untuk .wx__in,.wpcs,.wreg__f,.wfaq,.foot){position:relative}
+/* phones + tablets: only the R cluster, small, on a corner */
+body.e4b.nx .nxa--l{display:none}
+body.e4b.nx{--cp:16px}
+@media(min-width:768px){body.e4b.nx{--cp:24px}body.e4b.nx .nxa{--u:12px}}
+body.e4b.nx .nxa--sp.nxa--r{right:calc(var(--cp) - var(--u));bottom:calc(var(--u)*-1)}
+body.e4b.nx .nxa--ut.nxa--r{right:var(--cp);top:-40px}
+body.e4b.nx .nxa--pr.nxa--r{right:calc(var(--u)*-1);top:calc(var(--u)*-1)}
+body.e4b.nx .nxa--fm.nxa--r{left:calc(var(--u)*-1);right:auto;bottom:calc(var(--u)*-1)}
+body.e4b.nx .nxa--fq.nxa--r{left:calc(var(--u)*-1);top:calc(var(--u)*-1)}
+body.e4b.nx .nxa--ft{right:max(20px,calc(50% - 600px));top:calc(var(--u)*-1)}
+/* wide screens: L + R clusters just outside the block edges (L high, R low), hero-sized squares */
+@media(min-width:1200px){
+ body.e4b.nx .nxa{--u:18px;--g:14px}
+ body.e4b.nx .nxa--l{display:grid}
+ body.e4b.nx .nxa--l{top:28px;bottom:auto;right:auto;left:calc(var(--cp) - 2*var(--u) - var(--g))}
+ body.e4b.nx .nxa--r{bottom:28px!important;top:auto!important;left:auto!important;right:calc(var(--cp) - 2*var(--u) - var(--g))!important}
+ body.e4b.nx{--cp:40px}
+ /* blocks without side padding (price, form, FAQ): anchor straight to their edge, a bit further out */
+ body.e4b.nx :is(.nxa--pr,.nxa--fm,.nxa--fq){--g:36px}
+ body.e4b.nx :is(.nxa--pr,.nxa--fm,.nxa--fq).nxa--l{left:calc(-2*var(--u) - var(--g))}
+ body.e4b.nx :is(.nxa--pr,.nxa--fm,.nxa--fq).nxa--r{right:calc(-2*var(--u) - var(--g))!important}
+ body.e4b.nx .nxa--ut.nxa--l{top:4px}
+ body.e4b.nx .nxa--ft{top:calc(var(--u)*-1)!important;bottom:auto!important;right:max(40px,calc(50% - 580px))!important}
+}
+@media(min-width:1400px){body.e4b.nx .nxa{--u:22px;--g:28px}body.e4b.nx :is(.nxa--pr,.nxa--fm,.nxa--fq){--g:56px}}
+/* speaker photo accent: [solid][dots] left->right, dots against the photo/card divider */
+body.e4b.nx .vintro__ph::after{right:44px!important}
+body.e4b.nx .vintro__ph::before{right:0!important}
+/* pain-point illustration panels: soft Cekat-blue instead of grey, tiny pixel accent bottom-left */
+body.e4b.nx .wyi{position:relative;background:linear-gradient(180deg,#EAF1FD 0%,#DCE7FB 100%)!important;border:1px solid rgba(19,82,191,.18)!important}
+body.e4b.nx .wyi::after{content:"";position:absolute;left:8px;bottom:8px;width:20px;height:10px;background:linear-gradient(#1352BF,#1352BF) 0 0/10px 10px no-repeat,conic-gradient(#1352BF 25%,transparent 0 50%,#1352BF 0 75%,transparent 0) 10px 0/10px 10px no-repeat;opacity:.85;pointer-events:none;z-index:3}
