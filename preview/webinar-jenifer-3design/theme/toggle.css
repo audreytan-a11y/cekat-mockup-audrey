@@ -1,0 +1,40 @@
+/* MOCKUP ONLY: light/dark toggle layer (always loaded, after both theme stacks) */
+/* theme button */
+body.e4b .nav .thbtn{box-sizing:border-box;flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border-radius:50%;cursor:pointer;background:transparent;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s,color .2s}
+body.e4b .nav .thbtn svg{width:20px;height:20px;display:block}
+body.e4b .nav .thbtn:focus-visible{outline:2px solid #1352BF;outline-offset:2px}
+html[data-theme=light] body.e4b .nav .thbtn{color:#1352BF;border:1px solid rgba(19,82,191,.30)}
+html[data-theme=light] body.e4b .nav .thbtn:hover{background:rgba(19,82,191,.06);border-color:rgba(19,82,191,.55)}
+html[data-theme=dark] body.e4b .nav .thbtn{color:#fff;border:1px solid rgba(255,255,255,.35)}
+html[data-theme=dark] body.e4b .nav .thbtn:hover{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.55)}
+html[data-theme=light] body.e4b .thbtn .th-sun,html[data-theme=dark] body.e4b .thbtn .th-moon{display:none}
+/* smooth switch (class only present for ~0.5s after a click) */
+html.th-anim body.e4b,html.th-anim body.e4b *,html.th-anim body.e4b *::before,html.th-anim body.e4b *::after{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease,box-shadow .45s ease,opacity .45s ease!important}
+@media(prefers-reduced-motion:reduce){html.th-anim body.e4b *{transition:none!important}}
+/* phone nav: room for [logo] ... [toggle][Daftar Sekarang] */
+@media(max-width:430px){body.e4b .nav .brand .pt em{display:none}
+ body.e4b .nav .nav__r{gap:8px}
+ body.e4b .nav .thbtn{width:40px;height:40px}}
+@media(max-width:359px){body.e4b .nav .nav__in{padding-left:16px;padding-right:16px}
+ body.e4b .nav .nav__r{gap:6px}
+ body.e4b .nav .btn--sm{padding:0 9px}}
+/* hero disc at the eyebrow line in BOTH themes (vars from mockups/disc.js) */
+body.e4b .vepic.has-disc .glow{top:calc(var(--dt) - var(--ds)*.06)!important;bottom:auto!important;width:calc(var(--ds)*1.12)!important}
+body.e4b .vepic.has-disc .c{top:calc(var(--dt) + var(--ds)/2)!important;bottom:auto!important;transform:translate(-50%,-50%)!important}
+html[data-theme=dark] body.e4b .vepic.has-disc::before{content:"";position:absolute;left:50%;top:var(--dt);width:var(--ds);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,rgba(52,112,220,.42) 0%,rgba(19,82,191,.20) 55%,rgba(19,82,191,0) 88%);z-index:0;pointer-events:none}
+html[data-theme=dark] body.e4b .vepic img{position:relative;z-index:1}
+html[data-theme=dark] body.e4b .vepic .vtag{z-index:2}
+@media(max-width:359px){body.e4b .nav .thbtn{width:36px;height:36px}
+ body.e4b .nav .thbtn svg{width:18px;height:18px}
+ body.e4b .nav .btn--sm{padding:0 8px;letter-spacing:0}}
+@media(max-width:379px){body.e4b .nav .nav__in{padding-left:18px;padding-right:18px}
+ body.e4b .nav .btn--sm{padding:0 10px;letter-spacing:.02em}
+ body.e4b .nav .brand{flex:none}}
+@media(max-width:359px){body.e4b .nav .nav__in{padding-left:14px;padding-right:14px}
+ body.e4b .nav .thbtn{width:34px;height:34px}
+ body.e4b .nav .btn--sm{padding:0 8px;letter-spacing:0;font-size:11px}}
+@media(max-width:379px){html body.e4b .nav .nav__r a.btn.btn--sm{padding:0 10px!important;letter-spacing:.02em!important}}
+@media(max-width:359px){html body.e4b .nav .nav__r a.btn.btn--sm{padding:0 8px!important;letter-spacing:0!important;font-size:11px!important}}
+/* keep a >=44px hit area when the visible circle is smaller on phones */
+body.e4b .nav .thbtn{position:relative}
+body.e4b .nav .thbtn::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%);border-radius:50%}

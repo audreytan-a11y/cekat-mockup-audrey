@@ -1,0 +1,30 @@
+/* F2 blue × pink variants. Each sets --a (blue), --m (bridge), --b (pink), --btn gradient. */
+.c1{--a:#1753BB;--m:#6E9DED;--b:#6D9CED;--ba:#1753BB;--bm:#4F84E0;--bb:#3E77D9;--wash-a:rgba(23,83,187,.12);--wash-b:rgba(109,156,237,.14)}
+.c2{--a:#4883E8;--m:#ACC7F5;--b:#78A3EE;--ba:#2B6FE5;--bm:#5C8FE8;--bb:#2769DB;--wash-a:rgba(137,175,240,.35);--wash-b:rgba(172,199,245,.4)}
+.c3{--a:#2469E0;--m:#3F66A8;--b:#407BE0;--ba:#2469E0;--bm:#3A5F9E;--bb:#2F66C4;--wash-a:rgba(18,67,150,.1);--wash-b:rgba(64,123,224,.12)}
+.f2[class*=" c"] .hero{background:radial-gradient(55% 65% at 0% 0%,var(--wash-a),transparent 70%),radial-gradient(45% 60% at 100% 100%,var(--wash-b),transparent 70%),radial-gradient(30% 40% at 70% 10%,var(--wash-b),transparent 70%),linear-gradient(180deg,#FBFDFF,#F7FAFE)}
+.f2[class*=" c"] .hero h1 .grad{background-image:linear-gradient(90deg,var(--a) 0%,var(--m) 50%,var(--b) 100%)}
+.f2[class*=" c"] .btn{background:linear-gradient(120deg,var(--ba),var(--bm) 55%,var(--bb));box-shadow:0 10px 26px -10px color-mix(in srgb,var(--bm) 70%,transparent)}
+.f2[class*=" c"] .reg__top{background:linear-gradient(120deg,var(--ba),var(--bm) 55%,var(--bb))}
+.f2[class*=" c"] .reg{box-shadow:0 30px 60px -28px color-mix(in srgb,var(--bm) 40%,transparent),0 2px 6px rgba(16,43,90,.04)}
+.f2[class*=" c"] .cd{background:linear-gradient(90deg,var(--ba),var(--bm) 50%,var(--bb))}
+.f2[class*=" c"] .count i{color:rgba(255,255,255,.7)}
+.f2[class*=" c"] .tag{background:linear-gradient(90deg,color-mix(in srgb,var(--b) 10%,transparent),color-mix(in srgb,var(--a) 8%,transparent));border-color:color-mix(in srgb,var(--b) 45%,transparent)}
+.f2[class*=" c"] .tag i{background:var(--b);box-shadow:0 0 0 3px color-mix(in srgb,var(--b) 20%,transparent)}
+.f2[class*=" c"] .meta li::before{background:var(--m)}.f2[class*=" c"] .meta li:last-child::before{background:var(--b)}
+/* C2 cotton candy: heading gradient light, so keep it readable with a deeper end */
+.c2 .hero h1 .grad{background-image:linear-gradient(90deg,#1B62DC 0%,#82AAF0 50%,#4B85E9 100%)!important}
+/* C4: official Cekat blue #1753BB dominant, Trackr pink #1C65E3 accent */
+.c4{--a:#1753BB;--m:#3F76D6;--b:#1C65E3;--ba:#5189E9;--bm:#1753BB;--bb:#2469E0;--wash-a:rgba(23,83,187,.10);--wash-b:rgba(28,101,227,.06)}
+.c4 .hero h1 .grad{background-image:linear-gradient(90deg,#1753BB 0%,#1753BB 35%,#3F77D9 68%,#1C65E3 100%)!important}
+.c4 .btn{background:linear-gradient(120deg,#5189E9,#1753BB 55%,#2469E0)!important;box-shadow:0 10px 26px -10px rgba(23,83,187,.6)!important}
+.c4 .cd{background:linear-gradient(90deg,#5189E9,#1753BB 50%,#2469E0)!important;box-shadow:inset 0 -3px 0 #1C65E3}
+.c4 .tag{background:rgba(28,101,227,.06)!important;border-color:rgba(28,101,227,.45)!important}.c4 .tag i{background:#1C65E3!important}
+.c4 .meta li::before{background:#1753BB!important}.c4 .meta li:last-child::before{background:#1C65E3!important}
+.c4 .reg{border-top:3px solid #1753BB;box-shadow:0 30px 60px -28px rgba(23,83,187,.35),0 2px 6px rgba(16,43,90,.04)!important}
+.reg__hd{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid #E8EEF8}
+.reg__hd b{font-size:20px;color:#0B295C}
+.reg__hd em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1753BB;background:#EBF2FD;border-radius:999px;padding:5px 11px}
+.seats{display:flex;align-items:center;gap:8px;font-size:13.5px;color:#475367;margin:2px 0 10px}
+.seats b{color:#1753BA}.seats i{width:8px;height:8px;border-radius:50%;background:#1C65E3;box-shadow:0 0 0 4px rgba(28,101,227,.15);animation:sp 1.6s ease-in-out infinite}
+@keyframes sp{50%{box-shadow:0 0 0 7px rgba(28,101,227,.05)}}
