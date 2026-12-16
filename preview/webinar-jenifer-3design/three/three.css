@@ -74,9 +74,17 @@ body.e4b.nx .nxa--m8{right:22px;bottom:18px;--u:8px}
  body.e4b.nx .nxa--ft1{--u:20px;left:max(40px,calc(50% - 560px));top:calc(var(--u)*-1)}
 }
 @media(min-width:1200px) and (max-width:1399px){body.e4b.nx .nxa--sp1{--u:20px;left:-12px}body.e4b.nx .nxa--sp2{left:14px}}
-/* speaker photo accent: [solid][dots] left->right, dots against the photo/card divider */
-body.e4b.nx .vintro__ph::after{right:44px!important}
-body.e4b.nx .vintro__ph::before{right:0!important}
+/* speaker accent: no longer on the photo. Starts just past the photo/text divider, heading away from the photo:
+   dots first (against the line), then the solid square. Phones: small, dots under the horizontal divider, solid below. */
+body.e4b.nx .vintro__ph::before,body.e4b.nx .vintro__ph::after{content:none!important;display:none!important}
+body.e4b.nx .vintro__tx{position:relative}
+body.e4b.nx .vintro__tx::before,body.e4b.nx .vintro__tx::after{content:"";position:absolute;width:18px;height:18px;pointer-events:none;z-index:1}
+body.e4b.nx .vintro__tx::before{right:0;top:0;background:radial-gradient(circle,var(--b) 36%,transparent 40%) 0 0/6px 6px}
+body.e4b.nx .vintro__tx::after{right:0;top:18px;background:var(--b0,var(--b))}
+@media(min-width:900px){
+ body.e4b.nx .vintro__tx::before,body.e4b.nx .vintro__tx::after{width:32px;height:32px}
+ body.e4b.nx .vintro__tx::before{left:0;right:auto;top:0;background-size:8px 8px}
+ body.e4b.nx .vintro__tx::after{left:32px;right:auto;top:0}}
 /* pain-point illustration panels: soft Cekat-blue instead of grey */
 body.e4b.nx .wyi{background:linear-gradient(180deg,#EAF1FD 0%,#DCE7FB 100%)!important;border:1px solid rgba(19,82,191,.18)!important}
 
@@ -145,3 +153,7 @@ body.e4b.nx header.nxh .nxh__tx{padding-left:0!important;padding-right:0!importa
 body.e4b.nx header.nxh .nxh__ph{margin-left:calc(var(--px)*-1);margin-right:calc(var(--px)*-1)}
 @media(min-width:900px){body.e4b.nx header.nxh .nxh__ph{margin-left:0;margin-right:0}body.e4b.nx header.nxh .nxh__tx{padding-right:24px!important}}
 body.e4b.nx .nxsq .q--nsw{display:none}
+
+/* speaker heading in blue */
+body.e4b.nx h2.vintro__h{color:#1352BF!important;-webkit-text-fill-color:#1352BF!important}
+html[data-design=v2d] body.e4b.nx h2.vintro__h{color:#2F6BE0!important;-webkit-text-fill-color:#2F6BE0!important}
