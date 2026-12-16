@@ -74,17 +74,17 @@ body.e4b.nx .nxa--m8{right:22px;bottom:18px;--u:8px}
  body.e4b.nx .nxa--ft1{--u:20px;left:max(40px,calc(50% - 560px));top:calc(var(--u)*-1)}
 }
 @media(min-width:1200px) and (max-width:1399px){body.e4b.nx .nxa--sp1{--u:20px;left:-12px}body.e4b.nx .nxa--sp2{left:14px}}
-/* speaker accent: no longer on the photo. Starts just past the photo/text divider, heading away from the photo:
-   dots first (against the line), then the solid square. Phones: small, dots under the horizontal divider, solid below. */
+/* speaker accent: off the photo, just past the photo/text divider, heading away from the photo:
+   solid square first (against the line), then the dots. Phones: small, dots under the horizontal divider, solid below. */
 body.e4b.nx .vintro__ph::before,body.e4b.nx .vintro__ph::after{content:none!important;display:none!important}
 body.e4b.nx .vintro__tx{position:relative}
 body.e4b.nx .vintro__tx::before,body.e4b.nx .vintro__tx::after{content:"";position:absolute;width:18px;height:18px;pointer-events:none;z-index:1}
-body.e4b.nx .vintro__tx::before{right:0;top:0;background:radial-gradient(circle,var(--b) 36%,transparent 40%) 0 0/6px 6px}
-body.e4b.nx .vintro__tx::after{right:0;top:18px;background:var(--b0,var(--b))}
+body.e4b.nx .vintro__tx::before{right:0;top:18px;background:radial-gradient(circle,var(--b) 36%,transparent 40%) 0 0/6px 6px}
+body.e4b.nx .vintro__tx::after{right:0;top:0;background:var(--b0,var(--b))}
 @media(min-width:900px){
  body.e4b.nx .vintro__tx::before,body.e4b.nx .vintro__tx::after{width:32px;height:32px}
- body.e4b.nx .vintro__tx::before{left:0;right:auto;top:0;background-size:8px 8px}
- body.e4b.nx .vintro__tx::after{left:32px;right:auto;top:0}}
+ body.e4b.nx .vintro__tx::before{left:32px;right:auto;top:0;background-size:8px 8px}
+ body.e4b.nx .vintro__tx::after{left:0;right:auto;top:0}}
 /* pain-point illustration panels: soft Cekat-blue instead of grey */
 body.e4b.nx .wyi{background:linear-gradient(180deg,#EAF1FD 0%,#DCE7FB 100%)!important;border:1px solid rgba(19,82,191,.18)!important}
 
@@ -157,3 +157,16 @@ body.e4b.nx .nxsq .q--nsw{display:none}
 /* speaker heading in blue */
 body.e4b.nx h2.vintro__h{color:#1352BF!important;-webkit-text-fill-color:#1352BF!important}
 html[data-design=v2d] body.e4b.nx h2.vintro__h{color:#2F6BE0!important;-webkit-text-fill-color:#2F6BE0!important}
+
+/* speaker heading: casual marker script (Caveat 600, closest match to Audrey's reference), slight extra slant */
+body.e4b.nx h2.vintro__h{font-family:"Caveat",var(--sans)!important;font-weight:600!important;font-size:clamp(46px,12.5vw,64px)!important;line-height:1!important;letter-spacing:0!important;transform:rotate(-2deg);transform-origin:left center;margin:4px 0 18px!important;text-wrap:balance}
+@media(min-width:900px){body.e4b.nx h2.vintro__h{font-size:clamp(60px,5.4vw,78px)!important}}
+/* pain cards: deep Cekat blue with white text (Light + Light v2); Dark v2 keeps dark-blue cards with white text */
+html[data-design=light] .wyc,html[data-design=v2] body.e4b.nx .wyc{background:#1A56C4!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:none!important}
+html[data-design=light] .wyi,html[data-design=v2] body.e4b.nx .wyi{background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.24)!important;box-shadow:none!important}
+html[data-design=light] .wyc .wyc__t,html[data-design=v2] body.e4b.nx .wyc .wyc__t,html[data-design=v2d] body.e4b.nx .wyc .wyc__t{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-design=light] .wyc .wyc__p,html[data-design=v2] body.e4b.nx .wyc .wyc__p,html[data-design=v2d] body.e4b.nx .wyc .wyc__p{color:rgba(255,255,255,.85)!important;-webkit-text-fill-color:rgba(255,255,255,.85)!important}
+html[data-design=v2] body.e4b.nx .wyc .wyc__n,html[data-design=v2d] body.e4b.nx .wyc .wyc__n{color:rgba(255,255,255,.75)!important;-webkit-text-fill-color:rgba(255,255,255,.75)!important}
+html[data-design=light] .wyc .wyc__n{color:transparent!important;-webkit-text-fill-color:transparent!important;-webkit-text-stroke-color:rgba(255,255,255,.38)!important}
+html[data-design=light] .wya--off,html[data-design=v2] .wya--off{background:rgba(255,255,255,.8)!important}
+html[data-design=light] .wyc .wyi__leg span,html[data-design=v2] body.e4b.nx .wyc .wyi__leg span{color:rgba(255,255,255,.9)!important;-webkit-text-fill-color:rgba(255,255,255,.9)!important}
