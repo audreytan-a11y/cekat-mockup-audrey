@@ -316,3 +316,7 @@ body.e4b.nx .wyc .wyc__p{align-self:stretch!important;padding-right:0!important}
 @media(min-width:700px) and (max-width:1023px){body.e4b.nx .wy .wy__grid{grid-template-columns:minmax(0,1fr)!important;max-width:560px!important;margin-inline:auto!important}}
 body.e4b.nx .nxa--ut1{left:-28px;bottom:-28px}
 
+
+/* ===== rev K: phone only -- "Hosted by" badge to bottom-left corner of the hero photo (tablet/desktop unchanged) ===== */
+@media(max-width:599px){html body.e4b.nx .nxh__tag{top:auto!important;bottom:12px!important;left:12px!important}}
+
