@@ -205,9 +205,9 @@ html[data-design=v2d] body.e4b.nx .wyc .wyc__n{color:#9DB1DA!important;-webkit-t
 html[data-design=v2d] body.e4b.nx .wyc .wya--off{background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.24)!important}
 
 /* ===== rev C: Dark v2 "Daftar Sekarang" form: softer navy band, lighter card + fields, clearer borders, no glow / gradient ===== */
-html[data-design=v2d] body.e4b.nx section.wx.wreg{background-color:#111C33!important;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+html[data-design=v2d] body.e4b.nx section#form.wx.wreg{background-color:#111C33!important;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
 html[data-design=v2d] body.e4b.nx .wreg .wreg__sub{color:#C3CEE3!important;-webkit-text-fill-color:#C3CEE3!important}
-html[data-design=v2d] body.e4b.nx .wreg .wreg__f{background:#1A2747!important;border:1px solid rgba(255,255,255,.24)!important;box-shadow:none!important}
+html[data-design=v2d] body.e4b.nx section#form.wreg .wreg__f{background:#1A2747!important;border:1px solid rgba(255,255,255,.24)!important;box-shadow:none!important}
 html[data-design=v2d] body.e4b.nx .wreg :is(.wfi input,.wpm__t){background:#223461!important;border:1px solid rgba(255,255,255,.3)!important}
 html[data-design=v2d] body.e4b.nx .wreg .wfi input::placeholder{color:#9AA9C7!important}
 html[data-design=v2d] body.e4b.nx .wreg :is(.wfi>span,.wst__h){color:#D4DDEE!important;-webkit-text-fill-color:#D4DDEE!important}
