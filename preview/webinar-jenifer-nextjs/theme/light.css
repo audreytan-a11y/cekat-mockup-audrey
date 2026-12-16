@@ -1,0 +1,72 @@
+/* MOCKUP ONLY: light mode layer (on top of the lightness-flipped mono-blue CSS) */
+body.e4b{--lt-bg:#F5F8FE;--lt-bg2:#FFFFFF;--lt-tx:#0B1B3A;--lt-mu:#4A5B7A;--lt-ln:#DCE5F5;--lt-b:#1352BF;background:#F5F8FE!important;color:#0B1B3A}
+/* logos: show the real (colour) Cekat logo on light */
+body.e4b .brand img{filter:none!important}
+body.e4b .brand .pt,body.e4b .brand span{color:#4A5B7A!important}
+/* nav: frosted white */
+body.e4b .nav.is-s,body.e4b .nav.scrolled,body.e4b .nav[data-s]{background:rgba(255,255,255,.86)!important}
+/* accents: one Cekat blue */
+body.e4b .gt{-webkit-text-fill-color:#1352BF!important;color:#1352BF!important;background:none!important}
+body.e4b .vintro__k,body.e4b .wpc__eb,body.e4b .wpr__st,body.e4b .vaud,body.e4b .vintro__h{color:#1352BF!important;-webkit-text-fill-color:#1352BF!important}
+body.e4b .vintro__h{background:none!important}
+/* white text on every solid-blue element */
+body.e4b .vcta a.vbtn.vhcta,body.e4b .nav .btn--sm,body.e4b .wpc .wpc__btn:not(.wpc__btn--o),body.e4b .wreg__btn,body.e4b .wpc__bd,body.e4b .wst__n,body.e4b .wya--win .wya__tag{color:#fff!important;-webkit-text-fill-color:#fff!important}
+body.e4b .vcta a.vbtn.vhcta,body.e4b .nav .btn--sm,body.e4b .wpc .wpc__btn:not(.wpc__btn--o),body.e4b .wreg__btn{background:#1352BF!important;box-shadow:0 10px 22px -12px rgba(19,82,191,.55)!important}
+body.e4b .vcta a.vbtn.vhcta:hover,body.e4b .nav .btn--sm:hover,body.e4b .wpc .wpc__btn:not(.wpc__btn--o):hover,body.e4b .wreg__btn:hover{background:#0F45A3!important}
+body.e4b .wpc__bd,body.e4b .wst__n{background:#1352BF!important;box-shadow:none!important}
+/* outline buttons readable on light */
+body.e4b .vcta a.vhghost,body.e4b .nav .nav__ghost{color:#1352BF!important;border-color:rgba(19,82,191,.35)!important;background:transparent!important}
+body.e4b .vcta a.vhghost:hover,body.e4b .nav .nav__ghost:hover{background:rgba(19,82,191,.06)!important;border-color:rgba(19,82,191,.6)!important}
+body.e4b .wpc .wpc__btn.wpc__btn--o{color:#1352BF!important;border:1.5px solid rgba(19,82,191,.45)!important;background:#fff!important}
+body.e4b .wpc .wpc__btn.wpc__btn--o:hover{background:#EEF3FC!important;color:#0F45A3!important}
+/* hero: airy white -> pale blue, soft backdrop disc behind the photo */
+body.e4b .vh{background:linear-gradient(180deg,#FFFFFF 0%,#F2F6FD 70%,#EAF0FB 100%)!important}
+body.e4b .vh__bg::after{opacity:.5}
+body.e4b .vepic .glow{background:radial-gradient(closest-side,#DCE7FB 0%,#E7EEFC 55%,rgba(231,238,252,0) 78%)!important;opacity:1!important}
+body.e4b .vepic img{filter:drop-shadow(0 18px 30px rgba(11,27,58,.14))!important}
+body.e4b .vepic .c1,body.e4b .vepic .c2,body.e4b .vepic .c3{opacity:.45}
+body.e4b .vsub{color:#3A4B6A!important}
+body.e4b .vtag{background:#fff!important;border:1px solid #DCE5F5!important;box-shadow:0 12px 28px -16px rgba(11,27,58,.25)!important}
+/* sections: alternate white / pale blue */
+body.e4b .vintro{background:#EAF0FB!important}
+body.e4b section#untuk.wy{background:#FFFFFF!important}
+body.e4b section#harga.wpr{background:#F5F8FE!important}
+body.e4b section#form.wreg{background:#FFFFFF!important}
+body.e4b section#faq.wfq{background:#F5F8FE!important}
+body.e4b .foot{background:#FFFFFF!important;border-top:1px solid #DCE5F5}
+body.e4b .foot,body.e4b .foot a,body.e4b .foot p{color:#4A5B7A!important}
+/* cards: white with hairline border + soft shadow */
+body.e4b .vintro__card,body.e4b .wyc,body.e4b .wpc,body.e4b section#faq.wfq details,body.e4b .wpr__cd > *{background:#FFFFFF!important;border:1px solid #DCE5F5!important;box-shadow:0 18px 40px -30px rgba(11,27,58,.30)!important}
+body.e4b .wpc:not(.wpc--n){border-color:rgba(19,82,191,.45)!important}
+body.e4b section#faq.wfq details[open]{border-color:rgba(19,82,191,.45)!important}
+body.e4b .wyi{background:#F2F6FD!important;border-color:#DCE5F5!important}
+/* text greys */
+body.e4b .vintro__tx p:not(.vintro__k),body.e4b .wyc__p,body.e4b .wpc__d,body.e4b .wpc__s,body.e4b .wpr__cap,body.e4b .wreg__sub,body.e4b section#faq.wfq details p,body.e4b .wpc__ls small{color:#4A5B7A!important}
+body.e4b .wyc__n{color:rgba(19,82,191,.10)!important;-webkit-text-stroke-color:rgba(19,82,191,.18)!important}
+/* form fields */
+body.e4b .wfi input,body.e4b .wpm__r,body.e4b .wreg input{background:#F7F9FE!important;border:1px solid #D3DDF0!important;color:#0B1B3A!important}
+body.e4b .wreg input::placeholder{color:#8A97B0!important}
+body.e4b .wreg__pill{color:#1352BF!important;background:#EEF3FC!important;border-color:#CFDCF5!important}
+/* r2 tweaks */
+body.e4b .vh .hl,body.e4b .vh .hl *{background:none!important;-webkit-text-fill-color:#1352BF!important;color:#1352BF!important}
+body.e4b .vepic .glow{background:radial-gradient(closest-side,#C9D9F7 0%,#D9E5FA 52%,rgba(217,229,250,0) 74%)!important;filter:none!important}
+body.e4b .wpcs .wpc .wpc__eb{color:#1352BF!important}
+body.e4b .wpcs .wpc--n .wpc__eb{color:#4A5B7A!important}
+/* soft light-blue backdrop disc behind the speaker cut-out */
+body.e4b .vepic{position:relative}
+body.e4b .vepic::before{content:"";position:absolute;left:50%;top:9%;width:min(88%,560px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,#D3E0F8 0%,#E3EBFB 55%,rgba(234,240,251,0) 88%);z-index:0;pointer-events:none}
+body.e4b .vepic img{position:relative;z-index:1}
+body.e4b .vepic .vtag{z-index:2}
+/* FAQ +/- badge: white glyph on solid blue */
+body.e4b .wfq .wfaq summary::after{background:linear-gradient(#fff,#fff) center/11px 2px no-repeat,linear-gradient(#fff,#fff) center/2px 11px no-repeat,#1352BF!important;box-shadow:none!important}
+body.e4b .wfq .wfaq details[open] summary::after{background:linear-gradient(#fff,#fff) center/11px 2px no-repeat,#1352BF!important}
+/* payment radios visible on light */
+body.e4b .wpm__r{background:#F7F9FE!important}
+body.e4b .wpm__r input[type=radio],body.e4b .wpm__r i,body.e4b .wpm__r::before{border-color:#9DB0D3!important}
+/* price-card eyebrows: readable on white */
+body.e4b .wpc .wpc__l{color:#1352BF!important;-webkit-text-fill-color:#1352BF!important}
+body.e4b .wpc.wpc--n .wpc__l{color:#4A5B7A!important;-webkit-text-fill-color:#4A5B7A!important}
+/* r2: disc lowered so its top edge sits at the eyebrow line (vars set by mockups/disc.js); glow + rings follow it */
+body.e4b .vepic.has-disc::before{top:var(--dt)!important;width:var(--ds)!important}
+body.e4b .vepic.has-disc .glow{top:calc(var(--dt) - var(--ds)*.06)!important;bottom:auto!important;width:calc(var(--ds)*1.12)!important}
+body.e4b .vepic.has-disc .c{top:calc(var(--dt) + var(--ds)/2)!important;bottom:auto!important;transform:translate(-50%,-50%)!important}
