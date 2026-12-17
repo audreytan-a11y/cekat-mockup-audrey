@@ -320,3 +320,7 @@ body.e4b.nx .nxa--ut1{left:-28px;bottom:-28px}
 /* ===== rev K: phone only -- "Hosted by" badge to bottom-left corner of the hero photo (tablet/desktop unchanged) ===== */
 @media(max-width:599px){html body.e4b.nx .nxh__tag{top:auto!important;bottom:12px!important;left:12px!important}}
 
+
+/* ===== rev L: phone only -- "Halo, aku Nicholas…" on one line (scaled to fit, never larger than original 12.5vw) ===== */
+@media(max-width:599px){html body.e4b.nx h2.vintro__h{font-size:min(12.5vw,calc((100vw - 64px) / 7.4))!important;white-space:nowrap}}
+
